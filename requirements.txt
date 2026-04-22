@@ -1,0 +1,5 @@
+scrapy==2.11.0
+scrapy-redis==0.7.3
+redis==5.0.1
+psycopg2-binary==2.9.9
+lxml==4.9.3
